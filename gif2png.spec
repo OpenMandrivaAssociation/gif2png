@@ -5,7 +5,7 @@ Version:	3.0.4
 Release:	1
 License:	MIT style
 Group:		Graphics
-Url:		https://www.catb.org/~esr/gif2png/
+Url:		http://www.catb.org/~esr/gif2png/
 Source0:	http://www.catb.org/~esr/gif2png/%{name}-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	pkgconfig(libpng)
